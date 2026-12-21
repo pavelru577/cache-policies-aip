@@ -1,0 +1,5 @@
+Рябчук Павел Андреевич. Учебная реализация, 2026.
+Исходные данные синтетические. Результаты не относятся к реальному хозяйству или сервису LLM.
+Полные ссылки и библиографические сведения находятся в курсовой работе.
+Алгоритм ARC: N. Megiddo, D. S. Modha, ARC: A Self-Tuning, Low Overhead Replacement Cache, FAST 2003.
+https://www.usenix.org/conference/fast-03/presentation/arc-self-tuning-low-overhead-replacement-cache
